@@ -1,0 +1,43 @@
+{
+  "source": "synthetic",
+  "name": "Synthetic_Datacenter_10G",
+  "profile": {
+    "tag": "dc_10g",
+    "description": "Intra-datacenter 10 GbE link with micro-congestion bursts",
+    "model": "ornstein_uhlenbeck",
+    "seed": 42
+  },
+  "duration_sec": 60.0,
+  "point_count": 60,
+  "interval_sec": 1.0,
+  "has_native_delay": true,
+  "has_native_loss": true,
+  "burst": "256kb",
+  "tbf_latency": "50ms",
+  "stats": {
+    "rate_kbps": {
+      "min": 6226258.5,
+      "max": 10079697.16,
+      "mean": 8197759.63,
+      "p50": 8217914.96
+    },
+    "delay_ms": {
+      "min": 0.25,
+      "max": 0.37,
+      "mean": 0.3,
+      "p50": 0.3
+    },
+    "jitter_ms": {
+      "min": 0.01,
+      "max": 0.1,
+      "mean": 0.05,
+      "p50": 0.05
+    },
+    "loss_pct": {
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "p50": 0.0
+    }
+  }
+}

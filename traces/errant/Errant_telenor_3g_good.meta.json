@@ -1,0 +1,43 @@
+{
+  "source": "errant",
+  "name": "Errant_telenor_3g_good",
+  "profile": {
+    "operator": "telenor",
+    "country": "norway",
+    "rat": "3g",
+    "quality": "good"
+  },
+  "duration_sec": 60.0,
+  "point_count": 60,
+  "interval_sec": 1.0,
+  "has_native_delay": true,
+  "has_native_loss": false,
+  "burst": "32kb",
+  "tbf_latency": "300ms",
+  "stats": {
+    "rate_kbps": {
+      "min": 1662.39,
+      "max": 65088.59,
+      "mean": 18618.47,
+      "p50": 14569.23
+    },
+    "delay_ms": {
+      "min": 9.84,
+      "max": 195.55,
+      "mean": 61.89,
+      "p50": 62.59
+    },
+    "jitter_ms": {
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "p50": 0.0
+    },
+    "loss_pct": {
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "p50": 0.0
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "source": "confiwent",
+  "name": "Confiwent_puffer_high",
+  "profile": {
+    "collection": "puffer",
+    "rank": "high",
+    "original_file": "traceYW7-X3J7Jg7GqWp5PfMCrADQ6dne9UUjUtM5XD7NJ9s=_0"
+  },
+  "duration_sec": 199.240999937,
+  "point_count": 107,
+  "interval_sec": 1.88,
+  "has_native_delay": false,
+  "has_native_loss": false,
+  "burst": "64kb",
+  "tbf_latency": "150ms",
+  "stats": {
+    "rate_kbps": {
+      "min": 44.55,
+      "max": 5921.32,
+      "mean": 3599.99,
+      "p50": 3911.58
+    },
+    "delay_ms": {
+      "min": 20.0,
+      "max": 20.0,
+      "mean": 20.0,
+      "p50": 20.0
+    },
+    "jitter_ms": {
+      "min": 5.0,
+      "max": 5.0,
+      "mean": 5.0,
+      "p50": 5.0
+    },
+    "loss_pct": {
+      "min": 0.1,
+      "max": 0.1,
+      "mean": 0.1,
+      "p50": 0.1
+    }
+  }
+}

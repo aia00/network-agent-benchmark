@@ -1,0 +1,42 @@
+{
+  "source": "confiwent",
+  "name": "Confiwent_hsdpa_mid1",
+  "profile": {
+    "collection": "hsdpa",
+    "rank": "mid1",
+    "original_file": "norway_car_11_part4.log"
+  },
+  "duration_sec": 277.029999971,
+  "point_count": 40,
+  "interval_sec": 1.02,
+  "has_native_delay": false,
+  "has_native_loss": false,
+  "burst": "32kb",
+  "tbf_latency": "300ms",
+  "stats": {
+    "rate_kbps": {
+      "min": 1113.86,
+      "max": 2034.86,
+      "mean": 1561.53,
+      "p50": 1558.05
+    },
+    "delay_ms": {
+      "min": 75.0,
+      "max": 75.0,
+      "mean": 75.0,
+      "p50": 75.0
+    },
+    "jitter_ms": {
+      "min": 15.0,
+      "max": 15.0,
+      "mean": 15.0,
+      "p50": 15.0
+    },
+    "loss_pct": {
+      "min": 1.5,
+      "max": 1.5,
+      "mean": 1.5,
+      "p50": 1.5
+    }
+  }
+}

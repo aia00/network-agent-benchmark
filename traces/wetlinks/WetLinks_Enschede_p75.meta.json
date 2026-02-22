@@ -1,0 +1,41 @@
+{
+  "source": "wetlinks",
+  "name": "WetLinks_Enschede_p75",
+  "profile": {
+    "site": "Enschede",
+    "percentile": "p75"
+  },
+  "duration_sec": 30.0,
+  "point_count": 10,
+  "interval_sec": 3.0,
+  "has_native_delay": true,
+  "has_native_loss": true,
+  "burst": "64kb",
+  "tbf_latency": "200ms",
+  "stats": {
+    "rate_kbps": {
+      "min": 168167.6,
+      "max": 320630.47,
+      "mean": 257039.62,
+      "p50": 261694.63
+    },
+    "delay_ms": {
+      "min": 26.7,
+      "max": 34.24,
+      "mean": 30.28,
+      "p50": 29.47
+    },
+    "jitter_ms": {
+      "min": 7.01,
+      "max": 14.83,
+      "mean": 9.51,
+      "p50": 8.92
+    },
+    "loss_pct": {
+      "min": 0.0,
+      "max": 1.2,
+      "mean": 0.32,
+      "p50": 0.2
+    }
+  }
+}

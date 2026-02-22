@@ -1,0 +1,43 @@
+{
+  "source": "errant",
+  "name": "Errant_universal_4g_good",
+  "profile": {
+    "operator": "universal",
+    "country": "universal",
+    "rat": "4g",
+    "quality": "good"
+  },
+  "duration_sec": 60.0,
+  "point_count": 60,
+  "interval_sec": 1.0,
+  "has_native_delay": true,
+  "has_native_loss": false,
+  "burst": "64kb",
+  "tbf_latency": "200ms",
+  "stats": {
+    "rate_kbps": {
+      "min": 240.03,
+      "max": 106775.87,
+      "mean": 38961.43,
+      "p50": 30536.95
+    },
+    "delay_ms": {
+      "min": 19.48,
+      "max": 118.07,
+      "mean": 48.67,
+      "p50": 43.5
+    },
+    "jitter_ms": {
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "p50": 0.0
+    },
+    "loss_pct": {
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "p50": 0.0
+    }
+  }
+}

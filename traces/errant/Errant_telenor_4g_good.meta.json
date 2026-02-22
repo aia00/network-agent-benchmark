@@ -1,0 +1,43 @@
+{
+  "source": "errant",
+  "name": "Errant_telenor_4g_good",
+  "profile": {
+    "operator": "telenor",
+    "country": "norway",
+    "rat": "4g",
+    "quality": "good"
+  },
+  "duration_sec": 60.0,
+  "point_count": 60,
+  "interval_sec": 1.0,
+  "has_native_delay": true,
+  "has_native_loss": false,
+  "burst": "64kb",
+  "tbf_latency": "200ms",
+  "stats": {
+    "rate_kbps": {
+      "min": 208.59,
+      "max": 126411.9,
+      "mean": 40850.97,
+      "p50": 37089.61
+    },
+    "delay_ms": {
+      "min": 17.99,
+      "max": 120.96,
+      "mean": 50.43,
+      "p50": 46.88
+    },
+    "jitter_ms": {
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "p50": 0.0
+    },
+    "loss_pct": {
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "p50": 0.0
+    }
+  }
+}

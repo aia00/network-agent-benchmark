@@ -1,0 +1,43 @@
+{
+  "source": "errant",
+  "name": "Errant_starlink_leosat_universal",
+  "profile": {
+    "operator": "starlink",
+    "country": "universal",
+    "rat": "leosat",
+    "quality": "universal"
+  },
+  "duration_sec": 60.0,
+  "point_count": 60,
+  "interval_sec": 1.0,
+  "has_native_delay": true,
+  "has_native_loss": false,
+  "burst": "64kb",
+  "tbf_latency": "200ms",
+  "stats": {
+    "rate_kbps": {
+      "min": 38698.03,
+      "max": 285725.44,
+      "mean": 178189.23,
+      "p50": 178691.51
+    },
+    "delay_ms": {
+      "min": 13.9,
+      "max": 28.49,
+      "mean": 21.63,
+      "p50": 22.23
+    },
+    "jitter_ms": {
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "p50": 0.0
+    },
+    "loss_pct": {
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "p50": 0.0
+    }
+  }
+}

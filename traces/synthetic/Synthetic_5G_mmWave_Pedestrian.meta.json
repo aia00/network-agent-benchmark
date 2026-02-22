@@ -1,0 +1,43 @@
+{
+  "source": "synthetic",
+  "name": "Synthetic_5G_mmWave_Pedestrian",
+  "profile": {
+    "tag": "5g_mmwave_walk",
+    "description": "Walking user, intermittent mmWave blockage events",
+    "model": "ornstein_uhlenbeck",
+    "seed": 42
+  },
+  "duration_sec": 60.0,
+  "point_count": 60,
+  "interval_sec": 1.0,
+  "has_native_delay": true,
+  "has_native_loss": true,
+  "burst": "128kb",
+  "tbf_latency": "150ms",
+  "stats": {
+    "rate_kbps": {
+      "min": 36326.51,
+      "max": 1952034.08,
+      "mean": 1282345.96,
+      "p50": 1326024.47
+    },
+    "delay_ms": {
+      "min": 5.14,
+      "max": 30.67,
+      "mean": 9.75,
+      "p50": 8.88
+    },
+    "jitter_ms": {
+      "min": 0.13,
+      "max": 14.53,
+      "mean": 3.68,
+      "p50": 3.2
+    },
+    "loss_pct": {
+      "min": 0.01,
+      "max": 4.48,
+      "mean": 0.79,
+      "p50": 0.53
+    }
+  }
+}

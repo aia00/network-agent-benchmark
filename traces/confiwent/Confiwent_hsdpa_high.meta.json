@@ -1,0 +1,42 @@
+{
+  "source": "confiwent",
+  "name": "Confiwent_hsdpa_high",
+  "profile": {
+    "collection": "hsdpa",
+    "rank": "high",
+    "original_file": "norway_bus_15_part3.log"
+  },
+  "duration_sec": 72.1100001335,
+  "point_count": 45,
+  "interval_sec": 0.38,
+  "has_native_delay": false,
+  "has_native_loss": false,
+  "burst": "32kb",
+  "tbf_latency": "300ms",
+  "stats": {
+    "rate_kbps": {
+      "min": 4290.07,
+      "max": 5258.37,
+      "mean": 4743.59,
+      "p50": 4688.6
+    },
+    "delay_ms": {
+      "min": 75.0,
+      "max": 75.0,
+      "mean": 75.0,
+      "p50": 75.0
+    },
+    "jitter_ms": {
+      "min": 15.0,
+      "max": 15.0,
+      "mean": 15.0,
+      "p50": 15.0
+    },
+    "loss_pct": {
+      "min": 1.5,
+      "max": 1.5,
+      "mean": 1.5,
+      "p50": 1.5
+    }
+  }
+}

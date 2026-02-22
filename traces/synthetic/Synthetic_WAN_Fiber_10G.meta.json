@@ -1,0 +1,43 @@
+{
+  "source": "synthetic",
+  "name": "Synthetic_WAN_Fiber_10G",
+  "profile": {
+    "tag": "wan_10g",
+    "description": "Long-haul 10G fiber backbone, shared capacity",
+    "model": "ornstein_uhlenbeck",
+    "seed": 42
+  },
+  "duration_sec": 60.0,
+  "point_count": 60,
+  "interval_sec": 1.0,
+  "has_native_delay": true,
+  "has_native_loss": true,
+  "burst": "256kb",
+  "tbf_latency": "100ms",
+  "stats": {
+    "rate_kbps": {
+      "min": 2000000.0,
+      "max": 8830015.47,
+      "mean": 5709922.74,
+      "p50": 5482827.67
+    },
+    "delay_ms": {
+      "min": 22.77,
+      "max": 28.21,
+      "mean": 25.04,
+      "p50": 25.16
+    },
+    "jitter_ms": {
+      "min": 0.2,
+      "max": 3.64,
+      "mean": 2.05,
+      "p50": 2.13
+    },
+    "loss_pct": {
+      "min": 0.0,
+      "max": 0.04,
+      "mean": 0.02,
+      "p50": 0.02
+    }
+  }
+}

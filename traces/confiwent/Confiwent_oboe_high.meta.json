@@ -1,0 +1,42 @@
+{
+  "source": "confiwent",
+  "name": "Confiwent_oboe_high",
+  "profile": {
+    "collection": "oboe",
+    "rank": "high",
+    "original_file": "oboe_trace_194.txt"
+  },
+  "duration_sec": 134.004,
+  "point_count": 49,
+  "interval_sec": 2.78,
+  "has_native_delay": false,
+  "has_native_loss": false,
+  "burst": "64kb",
+  "tbf_latency": "150ms",
+  "stats": {
+    "rate_kbps": {
+      "min": 3274.79,
+      "max": 7840.64,
+      "mean": 5836.99,
+      "p50": 6048.16
+    },
+    "delay_ms": {
+      "min": 25.0,
+      "max": 25.0,
+      "mean": 25.0,
+      "p50": 25.0
+    },
+    "jitter_ms": {
+      "min": 5.0,
+      "max": 5.0,
+      "mean": 5.0,
+      "p50": 5.0
+    },
+    "loss_pct": {
+      "min": 0.2,
+      "max": 0.2,
+      "mean": 0.2,
+      "p50": 0.2
+    }
+  }
+}

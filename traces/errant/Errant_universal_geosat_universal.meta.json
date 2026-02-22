@@ -1,0 +1,43 @@
+{
+  "source": "errant",
+  "name": "Errant_universal_geosat_universal",
+  "profile": {
+    "operator": "universal",
+    "country": "universal",
+    "rat": "geosat",
+    "quality": "universal"
+  },
+  "duration_sec": 60.0,
+  "point_count": 60,
+  "interval_sec": 1.0,
+  "has_native_delay": true,
+  "has_native_loss": false,
+  "burst": "64kb",
+  "tbf_latency": "800ms",
+  "stats": {
+    "rate_kbps": {
+      "min": 3799.32,
+      "max": 1192288.56,
+      "mean": 321822.01,
+      "p50": 208051.42
+    },
+    "delay_ms": {
+      "min": 0.48,
+      "max": 239.47,
+      "mean": 130.99,
+      "p50": 165.85
+    },
+    "jitter_ms": {
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "p50": 0.0
+    },
+    "loss_pct": {
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "p50": 0.0
+    }
+  }
+}

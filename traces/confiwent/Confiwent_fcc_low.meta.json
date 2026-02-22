@@ -1,0 +1,42 @@
+{
+  "source": "confiwent",
+  "name": "Confiwent_fcc_low",
+  "profile": {
+    "collection": "fcc",
+    "rank": "low",
+    "original_file": "ferry.nesoddtangen-oslo-report.2011-02-01_1000CET.log"
+  },
+  "duration_sec": 36.479,
+  "point_count": 34,
+  "interval_sec": 1.11,
+  "has_native_delay": false,
+  "has_native_loss": false,
+  "burst": "128kb",
+  "tbf_latency": "100ms",
+  "stats": {
+    "rate_kbps": {
+      "min": 56.59,
+      "max": 385.91,
+      "mean": 126.16,
+      "p50": 110.47
+    },
+    "delay_ms": {
+      "min": 15.0,
+      "max": 15.0,
+      "mean": 15.0,
+      "p50": 15.0
+    },
+    "jitter_ms": {
+      "min": 2.0,
+      "max": 2.0,
+      "mean": 2.0,
+      "p50": 2.0
+    },
+    "loss_pct": {
+      "min": 0.05,
+      "max": 0.05,
+      "mean": 0.05,
+      "p50": 0.05
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "source": "synthetic",
+  "name": "Synthetic_5G_mmWave_Stationary",
+  "profile": {
+    "tag": "5g_mmwave_static",
+    "description": "Stationary user near mmWave gNB, line-of-sight",
+    "model": "ornstein_uhlenbeck",
+    "seed": 42
+  },
+  "duration_sec": 60.0,
+  "point_count": 60,
+  "interval_sec": 1.0,
+  "has_native_delay": true,
+  "has_native_loss": true,
+  "burst": "128kb",
+  "tbf_latency": "100ms",
+  "stats": {
+    "rate_kbps": {
+      "min": 1255706.67,
+      "max": 2848010.96,
+      "mean": 2053338.59,
+      "p50": 2023712.74
+    },
+    "delay_ms": {
+      "min": 4.74,
+      "max": 7.75,
+      "mean": 6.06,
+      "p50": 6.06
+    },
+    "jitter_ms": {
+      "min": 0.62,
+      "max": 2.92,
+      "mean": 1.56,
+      "p50": 1.57
+    },
+    "loss_pct": {
+      "min": 0.02,
+      "max": 0.22,
+      "mean": 0.11,
+      "p50": 0.11
+    }
+  }
+}

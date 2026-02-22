@@ -1,0 +1,43 @@
+{
+  "source": "errant",
+  "name": "Errant_universal_3g_bad",
+  "profile": {
+    "operator": "universal",
+    "country": "universal",
+    "rat": "3g",
+    "quality": "bad"
+  },
+  "duration_sec": 60.0,
+  "point_count": 60,
+  "interval_sec": 1.0,
+  "has_native_delay": true,
+  "has_native_loss": false,
+  "burst": "32kb",
+  "tbf_latency": "300ms",
+  "stats": {
+    "rate_kbps": {
+      "min": 60.13,
+      "max": 17166.51,
+      "mean": 5554.84,
+      "p50": 4700.3
+    },
+    "delay_ms": {
+      "min": 9.91,
+      "max": 198.92,
+      "mean": 68.99,
+      "p50": 63.68
+    },
+    "jitter_ms": {
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "p50": 0.0
+    },
+    "loss_pct": {
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "p50": 0.0
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "source": "confiwent",
+  "name": "Confiwent_fcc_mid1",
+  "profile": {
+    "collection": "fcc",
+    "rank": "mid1",
+    "original_file": "tram.jernbanetorget-universitetssykehuset-report.2010-11-23_1606CET_part6.log"
+  },
+  "duration_sec": 762.591,
+  "point_count": 104,
+  "interval_sec": 1.05,
+  "has_native_delay": false,
+  "has_native_loss": false,
+  "burst": "128kb",
+  "tbf_latency": "100ms",
+  "stats": {
+    "rate_kbps": {
+      "min": 103.33,
+      "max": 1784.07,
+      "mean": 993.23,
+      "p50": 1031.2
+    },
+    "delay_ms": {
+      "min": 15.0,
+      "max": 15.0,
+      "mean": 15.0,
+      "p50": 15.0
+    },
+    "jitter_ms": {
+      "min": 2.0,
+      "max": 2.0,
+      "mean": 2.0,
+      "p50": 2.0
+    },
+    "loss_pct": {
+      "min": 0.05,
+      "max": 0.05,
+      "mean": 0.05,
+      "p50": 0.05
+    }
+  }
+}

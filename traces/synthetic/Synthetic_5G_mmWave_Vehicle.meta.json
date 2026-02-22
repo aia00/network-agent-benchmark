@@ -1,0 +1,43 @@
+{
+  "source": "synthetic",
+  "name": "Synthetic_5G_mmWave_Vehicle",
+  "profile": {
+    "tag": "5g_mmwave_drive",
+    "description": "Vehicular user, frequent handovers and blockage",
+    "model": "ornstein_uhlenbeck",
+    "seed": 42
+  },
+  "duration_sec": 60.0,
+  "point_count": 60,
+  "interval_sec": 1.0,
+  "has_native_delay": true,
+  "has_native_loss": true,
+  "burst": "128kb",
+  "tbf_latency": "200ms",
+  "stats": {
+    "rate_kbps": {
+      "min": 20000.0,
+      "max": 2208555.84,
+      "mean": 933566.84,
+      "p50": 858348.86
+    },
+    "delay_ms": {
+      "min": 3.94,
+      "max": 17.53,
+      "mean": 9.71,
+      "p50": 9.73
+    },
+    "jitter_ms": {
+      "min": 0.55,
+      "max": 8.64,
+      "mean": 4.69,
+      "p50": 4.78
+    },
+    "loss_pct": {
+      "min": 0.0,
+      "max": 1.93,
+      "mean": 1.03,
+      "p50": 1.08
+    }
+  }
+}

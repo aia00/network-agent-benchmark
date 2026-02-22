@@ -1,0 +1,42 @@
+{
+  "source": "confiwent",
+  "name": "Confiwent_fcc_high",
+  "profile": {
+    "collection": "fcc",
+    "rank": "high",
+    "original_file": "bus.ljansbakken-oslo-report.2010-09-30_1114CEST.log"
+  },
+  "duration_sec": 1413.288,
+  "point_count": 1387,
+  "interval_sec": 1.02,
+  "has_native_delay": false,
+  "has_native_loss": false,
+  "burst": "128kb",
+  "tbf_latency": "100ms",
+  "stats": {
+    "rate_kbps": {
+      "min": 108.77,
+      "max": 5842.06,
+      "mean": 3594.71,
+      "p50": 4150.46
+    },
+    "delay_ms": {
+      "min": 15.0,
+      "max": 15.0,
+      "mean": 15.0,
+      "p50": 15.0
+    },
+    "jitter_ms": {
+      "min": 2.0,
+      "max": 2.0,
+      "mean": 2.0,
+      "p50": 2.0
+    },
+    "loss_pct": {
+      "min": 0.05,
+      "max": 0.05,
+      "mean": 0.05,
+      "p50": 0.05
+    }
+  }
+}

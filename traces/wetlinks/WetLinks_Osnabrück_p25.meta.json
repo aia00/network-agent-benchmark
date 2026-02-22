@@ -1,0 +1,41 @@
+{
+  "source": "wetlinks",
+  "name": "WetLinks_Osnabr\u00fcck_p25",
+  "profile": {
+    "site": "Osnabr\u00fcck",
+    "percentile": "p25"
+  },
+  "duration_sec": 30.0,
+  "point_count": 10,
+  "interval_sec": 3.0,
+  "has_native_delay": true,
+  "has_native_loss": true,
+  "burst": "64kb",
+  "tbf_latency": "200ms",
+  "stats": {
+    "rate_kbps": {
+      "min": 139408.13,
+      "max": 251591.33,
+      "mean": 186837.58,
+      "p50": 181912.7
+    },
+    "delay_ms": {
+      "min": 26.95,
+      "max": 37.66,
+      "mean": 31.84,
+      "p50": 31.74
+    },
+    "jitter_ms": {
+      "min": 5.78,
+      "max": 12.51,
+      "mean": 7.73,
+      "p50": 6.53
+    },
+    "loss_pct": {
+      "min": 0.0,
+      "max": 1.6,
+      "mean": 0.4,
+      "p50": 0.4
+    }
+  }
+}
